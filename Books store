@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Book Store</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #555;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        .welcome {
+            text-align: center;
+            padding: 30px;
+            background-color: #e8d5b7;
+        }
+
+        .books {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .book {
+            display: inline-block;
+            background-color: white;
+            width: 200px;
+            margin: 15px;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 2px 2px 8px gray;
+        }
+
+        .book img {
+            width: 150px;
+            height: 180px;
+        }
+
+        .book button {
+            background-color: #333;
+            color: white;
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .book button:hover {
+            background-color: green;
+        }
+
+        .categories {
+            background-color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .about {
+            text-align: center;
+            padding: 25px;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>MY BOOK STORE</h1>
+        <p>Your Favourite Place for Books</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#books">Books</a>
+        <a href="#categories">Categories</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="welcome" id="home">
+        <h2>Welcome to My Book Store</h2>
+        <p>Discover new books and explore the world of knowledge.</p>
+    </div>
+
+    <div class="books" id="books">
+        <h2>Our Popular Books</h2>
+
+        <div class="book">
+            <img src="https://covers.openlibrary.org/b/id/10521270-L.jpg" alt="Harry Potter">
+            <h3>Harry Potter</h3>
+            <p>Author: J.K. Rowling</p>
+            <p>Price: ₹450</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="book">
+            <img src="https://covers.openlibrary.org/b/id/8228691-L.jpg" alt="The Alchemist">
+            <h3>The Alchemist</h3>
+            <p>Author: Paulo Coelho</p>
+            <p>Price: ₹300</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="book">
+            <img src="https://covers.openlibrary.org/b/id/11153224-L.jpg" alt="Rich Dad Poor Dad">
+            <h3>Rich Dad Poor Dad</h3>
+            <p>Author: Robert Kiyosaki</p>
+            <p>Price: ₹350</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="book">
+            <img src="https://covers.openlibrary.org/b/id/12547191-L.jpg" alt="Atomic Habits">
+            <h3>Atomic Habits</h3>
+            <p>Author: James Clear</p>
+            <p>Price: ₹400</p>
+            <button>Buy Now</button>
+        </div>
+
+    </div>
+
+    <div class="categories" id="categories">
+        <h2>Book Categories</h2>
+        <p>1. Science Books</p>
+        <p>2. Story Books</p>
+        <p>3. Computer Books</p>
+        <p>4. History Books</p>
+        <p>5. Educational Books</p>
+    </div>
+
+    <div class="about" id="about">
+        <h2>About Us</h2>
+        <p>
+            My Book Store is a place where readers can find
+            their favourite books at affordable prices.
+            We believe that books are the best friends of humans.
+        </p>
+    </div>
+
+    <footer id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: mybookstore@gmail.com</p>
+        <p>Phone: 9876543210</p>
+        <p>© 2026 My Book Store. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
